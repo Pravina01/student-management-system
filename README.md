@@ -1,16 +1,100 @@
-# React + Vite
+# Student Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and user-friendly Student Management System built using **React.js**. This project helps administrators manage student records and track daily attendance through an interactive dashboard.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Admin Login and Logout
+- Dashboard with Student Statistics
+- Student Registration
+- Add New Student Records
+- Edit Student Details
+- Delete Student Records
+- Search Student Records
+- Student Profile Photo Upload
+- Student Details Management
+- Date-wise Attendance Management
+- Mark Students as Present or Absent
+- Attendance Summary
+- Browser Local Storage for Data Persistence
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Browser Local Storage
 
-## Expanding the Oxlint configuration
+## Demo Login
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+For demonstration purposes:
+
+- **Username:** `admin`
+- **Password:** `Admin@123`
+
+> Note: This is a frontend demo project. Login credentials are hardcoded, and data is stored in browser Local Storage. It does not currently use a secure backend authentication system or database.
+
+## Installation and Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/student-management-system.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd student-management-system
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the application.
+
+## Project Structure
+
+```text
+student-react/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   └── Attendance.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Future Enhancements
+
+- Backend Integration
+- Database Connectivity
+- Secure Admin Authentication
+- Student Marks Management
+- Report Generation
+- Student Profile Management
+
+## Author
+
+Developed as a Student Management System project using React.js.
+
+## License
+
+This project is created for educational and learning purposes.
+
